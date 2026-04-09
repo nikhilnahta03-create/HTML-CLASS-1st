@@ -1,11 +1,136 @@
-
 h1{
     color: aquamarine;
-    background-color: blueviolet;
+    background-color: rgb(181, 125, 58);
+}
+#Aa1{
+    color: blueviolet; font-size: xx-large; text-decoration: solid; 
 }
 p{
-    te
-    font-size: x-large;
-    color: antiquewhite;
-    background-color: blueviolet;
+    color: brown;
 }
+.A1{
+    color: rgb(232, 94, 8);background-color: rgb(56, 221, 19); text-decoration: solid; font-size: xx-large;
+
+}
+.B{
+    color: rgb(7, 100, 55); background-color: thistle; font-display: fallback;
+}
+
+.border{
+
+
+    border: 2px solid blue;
+}
+.span{
+    color: rgb(62, 7, 113); border: 2px solid black ; padding-left: 10px; padding-top: 10px; background-color: cadetblue;
+   margin-top: 10px; width: 500px; border-top-left-radius: 20px; border-right: 20px; border-bottom-left-radius: 20px;
+}
+.Box{
+    border: 2px solid black; width: 500px; height: 400px; text-align: center; padding-top: 100px;
+    border-radius: 1000px;  border-top-left-radius: 20; border-top-right-radius: 20;
+
+}
+#mainbox{
+    width: 100%;
+    height: 300px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    gap: 500px;
+    align-items: center;
+}
+.small{
+border: 2px solid black;
+    height: 200px;
+    width: 200px;
+    
+
+    
+}
+.circle{
+
+border: 2px solid black;
+height: 200px; 
+width: 200px;
+border-radius: 50%;
+text-align: center;
+}
+ 
+.curvesquare{
+border: 2px solid black;
+height: 200px;
+width: 200px;
+border-radius: 50px;
+text-align: center;
+}
+
+
+#B1{
+
+border: 2px solid black;
+height: 700px;
+width: 30%;
+border-radius: 20px;
+
+}
+.la{
+height: 300px;
+width: 100%;
+
+}
+.aaa{
+height: 100%;
+width: 100%;
+border-radius: 20px;
+
+}
+
+.bbb{
+    color: blueviolet; 
+    text-align: center;
+    
+    
+}
+.pp{
+padding-left: 10%; padding-right: 10%;
+
+}
+.third{
+    border: 1px solid black;
+    height: 113px; 
+    width: 100%;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    display: flex;
+    text-align: center;
+    
+}
+.th{
+height: 100%;
+width: 33%;
+border: 2px solid black;
+border-bottom-left-radius: 20px;
+
+
+
+
+}
+
+.th2{
+
+    height: 100%;
+    width: 33%;
+    border: 2px solid black;
+   display: flex;
+   
+}
+
+.th3{
+    height: 100%;
+    width: 33%;
+    border: 2px solid black;
+
+}
+
+
+
